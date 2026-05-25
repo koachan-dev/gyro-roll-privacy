@@ -93,7 +93,7 @@ We may update this Privacy Policy from time to time. The "Last updated" date at 
 
 For privacy-related questions or deletion requests, please contact:
 
-**Email**: koachanyoshik0602@gmail.com
+**Email**: koachan.dev@gmail.com
 
 ---
 
@@ -192,4 +192,4 @@ Gyro Roll は 13 歳未満の子どもを対象としていません。 13 歳�
 
 プライバシー関連のお問い合わせ・削除リクエストは下記までご連絡ください。
 
-**メールアドレス**: koachanyoshik0602@gmail.com
+**メールアドレス**: koachan.dev@gmail.com
